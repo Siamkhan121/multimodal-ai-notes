@@ -1,5 +1,7 @@
 # Multimodal AI Notes
 
+![Type: study notes](https://img.shields.io/badge/type-study%20notes-blue.svg) ![Examples: pure Python](https://img.shields.io/badge/examples-pure%20Python-3776AB.svg) [![Last commit](https://img.shields.io/github/last-commit/Siamkhan121/multimodal-ai-notes)](https://github.com/Siamkhan121/multimodal-ai-notes/commits/main)
+
 Study notes and small, dependency-free examples on multimodal machine
 learning: models that combine inputs such as images, text, audio, and
 structured data.
@@ -28,3 +30,9 @@ I work on medical vision-language evaluation, where a model may answer
 from language priors instead of the image. Understanding alignment and
 fusion in general multimodal systems helps design better tests for
 that failure mode.
+
+## Related repositories
+
+- [medical-vqa-evaluation-toolkit](https://github.com/Siamkhan121/medical-vqa-evaluation-toolkit) — evaluating vision-language models on medical VQA.
+- [llm-evaluation-notes](https://github.com/Siamkhan121/llm-evaluation-notes) — benchmarks, rubrics, contamination, and judge bias.
+- [computer-vision-basics](https://github.com/Siamkhan121/computer-vision-basics) — classification, detection, and evaluation metrics.
